@@ -1,20 +1,20 @@
 <div align="center">
 
-# 🎮 Night Camp Portal
+# 🎮 Duiduy Multiplay
 
 ### เปิดเว็บเกมหลายจอในหน้าต่างเดียว · แยกล็อกอินทุกจอ · ฟาร์มหลายไอดีลื่น ๆ บน Windows
 
-[![รุ่นล่าสุด](https://img.shields.io/github/v/release/chivaszxchannel/night-camp-portal?label=%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%AA%E0%B8%B8%E0%B8%94&style=for-the-badge&color=d97706)](https://github.com/chivaszxchannel/night-camp-portal/releases/latest)
-[![ดาวน์โหลด](https://img.shields.io/github/downloads/chivaszxchannel/night-camp-portal/total?label=%E0%B8%94%E0%B8%B2%E0%B8%A7%E0%B8%99%E0%B9%8C%E0%B9%82%E0%B8%AB%E0%B8%A5%E0%B8%94&style=for-the-badge&color=2563eb)](https://github.com/chivaszxchannel/night-camp-portal/releases/latest)
+[![รุ่นล่าสุด](https://img.shields.io/github/v/release/chivaszxchannel/duiduy-multiplay?label=%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%AA%E0%B8%B8%E0%B8%94&style=for-the-badge&color=d97706)](https://github.com/chivaszxchannel/duiduy-multiplay/releases/latest)
+[![ดาวน์โหลด](https://img.shields.io/github/downloads/chivaszxchannel/duiduy-multiplay/total?label=%E0%B8%94%E0%B8%B2%E0%B8%A7%E0%B8%99%E0%B9%8C%E0%B9%82%E0%B8%AB%E0%B8%A5%E0%B8%94&style=for-the-badge&color=2563eb)](https://github.com/chivaszxchannel/duiduy-multiplay/releases/latest)
 ![Windows](https://img.shields.io/badge/Windows-64--bit-0e141f?style=for-the-badge&logo=windows)
 
 <br>
 
-<img src="docs/screenshot.png" alt="Night Camp Portal" width="860">
+<img src="docs/screenshot.png" alt="Duiduy Multiplay" width="860">
 
 <br>
 
-### [⬇️ &nbsp; ดาวน์โหลดตัวติดตั้ง &nbsp; ⬇️](https://github.com/chivaszxchannel/night-camp-portal/releases/latest)
+### [⬇️ &nbsp; ดาวน์โหลดตัวติดตั้ง &nbsp; ⬇️](https://github.com/chivaszxchannel/duiduy-multiplay/releases/latest)
 
 <sub>By ทีม **ดุ๋ยดุ่ย** · ต้นแบบ/ผู้ริเริ่ม **อ๊ะโต๋วว (มิน)** · พัฒนาต่อ **รุ่ยเจี๋ย (BM)**</sub>
 
@@ -37,9 +37,9 @@
 
 ## 🚀 เริ่มใช้
 
-1. [**ดาวน์โหลดตัวติดตั้ง**](https://github.com/chivaszxchannel/night-camp-portal/releases/latest) แล้วดับเบิลคลิก รอประมาณ 15 วินาที
+1. [**ดาวน์โหลดตัวติดตั้ง**](https://github.com/chivaszxchannel/duiduy-multiplay/releases/latest) แล้วดับเบิลคลิก รอประมาณ 15 วินาที
 2. ถ้า Windows เตือน (หน้าจอฟ้า) กด **"ข้อมูลเพิ่มเติม" → "เรียกใช้ต่อไป"**
-3. เปิดจากไอคอน **Night Camp Portal** บนเดสก์ท็อป แล้วล็อกอินเกมในแต่ละจอ
+3. เปิดจากไอคอน **Duiduy Multiplay** บนเดสก์ท็อป แล้วล็อกอินเกมในแต่ละจอ
 
 > 💻 ใช้ได้กับ Windows 64 บิต · ไม่ต้องลงโปรแกรมอื่นเพิ่ม · RAM ~1.1 GB + จอละ 300–500 MB
 
